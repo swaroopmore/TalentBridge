@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TalentBridge</title>
+
+<style>
+body {
+    margin:0;
+    font-family: 'Segoe UI', Arial;
+    background:#f3f2ef;
+}
+
+/* NAVBAR */
+.navbar {
+    background:white;
+    padding:15px 40px;
+    font-size:20px;
+    font-weight:bold;
+    color:#0a66c2;
+    border-bottom:1px solid #ddd;
+}
+
+/* MAIN */
+.container {
+    width:85%;
+    margin:50px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* LEFT */
+.left {
+    width:55%;
+}
+
+.title {
+    font-size:40px;
+    font-weight:bold;
+    color:#000;
+}
+
+.tagline {
+    margin-top:10px;
+    font-size:18px;
+    color:#666;
+}
+
+.desc {
+    margin-top:20px;
+    line-height:1.6;
+    color:#555;
+}
+
+/* RIGHT CARD */
+.card {
+    width:320px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+/* BUTTONS */
+.btn {
+    width:100%;
+    padding:10px;
+    margin-top:15px;
+    border:none;
+    border-radius:20px;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.login {
+    background:#0a66c2;
+    color:white;
+}
+
+.register {
+    background:white;
+    border:1px solid #0a66c2;
+    color:#0a66c2;
+}
+
+.btn:hover {
+    opacity:0.9;
+}
+
+/* FOOTER */
+.footer {
+    text-align:center;
+    margin-top:30px;
+    font-size:12px;
+    color:#777;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+    TalentBridge
+</div>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+        <div class="title">
+            Welcome to TalentBridge
+        </div>
+
+        <div class="tagline">
+            Bridging Talent with Opportunity
+        </div>
+
+        <div class="desc">
+            TalentBridge is a centralized platform designed to connect students with top companies through internships and assessments.
+            <br><br>
+            ✔ Apply to internships seamlessly<br>
+            ✔ Participate in online assessments<br>
+            ✔ Get shortlisted based on performance<br>
+            ✔ Start your career journey with confidence
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="card">
+
+        <h2>Join TalentBridge</h2>
+
+        <button class="btn login" onclick="location.href='login.jsp'">
+            Sign in
+        </button>
+
+        <button class="btn register" onclick="location.href='register.jsp'">
+            Register
+        </button>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    © 2026 TalentBridge. All rights reserved.
+</div>
+
+</body>
+</html>
